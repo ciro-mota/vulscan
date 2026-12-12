@@ -13,7 +13,7 @@ COPY vulscan.nse .
 RUN wget -q -O known_exploited_vulnerabilities.csv https://www.cisa.gov/sites/default/files/csv/known_exploited_vulnerabilities.csv && \
     wget -q -O files_exploits.csv https://gitlab.com/exploit-database/exploitdb/-/raw/main/files_exploits.csv
 
-FROM chainguard/wolfi-base:latest@sha256:cc7d4006ee760d035bbfb8475cabbed324d2ee400bfce8972742a318608d31fd AS vulscan-distroless
+FROM chainguard/wolfi-base:latest@sha256:bfabb3bc945076de490603cd5bd0592c5cc1ae32b5f98450816754a08bd0ab3b AS vulscan-distroless
 
 LABEL org.opencontainers.image.title="Vulscan"
 LABEL org.opencontainers.image.description="Advanced vulnerability scanning with Nmap NSE."
