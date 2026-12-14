@@ -42,7 +42,7 @@ Build:
 
 Lint:
   stage: lint
-  image: hadolint/hadolint:latest-debian@sha256:9a3944b7fddcb947d1ffd90829ac1a6e5c30479223358f249d8b96c7d0019e27
+  image: hadolint/hadolint:latest-debian@sha256:951bcea0b2477d88ccee6bb87c5b089a2f7820e47a0690ad57ba3e1595124d90
   script:
     - hadolint Dockerfile
 
